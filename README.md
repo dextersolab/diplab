@@ -12,11 +12,30 @@ so you see the best spots to enter, accumulate and exit.
 <img src="https://img.shields.io/badge/runtime_deps-0-9aa0a6?style=flat-square&labelColor=0a0a0a" alt="zero dependencies" />
 <img src="https://img.shields.io/badge/python-3.12-4a86c8?style=flat-square&labelColor=0a0a0a" alt="python 3.12" />
 <img src="https://img.shields.io/badge/direction_accuracy-85%25-3fae7a?style=flat-square&labelColor=0a0a0a" alt="direction accuracy 85%" />
+<img src="https://img.shields.io/badge/active_build-private-e0736b?style=flat-square&labelColor=0a0a0a" alt="active build is private" />
 <img src="https://img.shields.io/badge/license-MIT-e0a94c?style=flat-square&labelColor=0a0a0a" alt="MIT" />
 
 ![DIPLAB](banner.jpg)
 
 </div>
+
+<div align="center">
+
+## The open-source demo lives here. The real build is private.
+
+</div>
+
+DIPLAB came a long way since this release. The version that powers the live site
+now runs far faster, reads deeper, and does things this code does not. That build
+moved to a private repository and is closed source, so the engine and the new
+features stay ours and do not get copied.
+
+What lives here is the original open-source version, kept public on purpose. It is
+real, it still runs, and anyone can read it to see how the whale read works and
+check the idea for themselves. For the full, current terminal, use
+[diplab.trade](https://diplab.trade).
+
+---
 
 Every scanner shows you *how much* a token's whales hold. None of them tell you
 *what they are about to do with it.* You are not losing to the rug you bought -
@@ -209,4 +228,3 @@ tells you.
 
 > the vision: the pre-trade check every Robinhood memecoin trader runs first -
 > and the radar that shows where smart money moves next.
-
